@@ -6,7 +6,7 @@ type P={params:Promise<{slug:string}>};
 const find=async(p:P["params"])=>{const {slug}=await p; return projects.find(x=>x.slug===slug)};
 export const generateStaticParams=()=>projects.map(p=>({slug:p.slug}));
 export async function generateMetadata({params}:P){const p=await find(params); return {title:p?.name,description:p?.summary}}
-const List=({title,items}:{title:string;items:string[]})=><div><h2 className="font-bold text-navy">{title}</h2><ul className="mt-2 space-y-2 text-muted">{(items.length?items:["To be added"]).map(i=><li key={i}>{i}</li>)}</ul></div>;
+const List=({title,items}:{title:string;items:string[]})=>items.length?<div><h2 className="font-bold text-navy">{title}</h2><ul className="mt-2 space-y-2 text-muted">{items.map(i=><li key={i}>{i}</li>)}</ul></div>:null;
 export default async function Page({params}:P){
   const p=await find(params); if(!p) notFound();
   return <article className="wrap py-12 md:py-20"><a href={`${base}/#projects`} className="text-sm underline">All projects</a>

@@ -1,5 +1,5 @@
 import { base } from "../content/base";
-import "@fontsource-variable/schibsted-grotesk"; import "./globals.css";
+import "@fontsource-variable/schibsted-grotesk"; import "@fontsource-variable/source-serif-4"; import "./globals.css";
 import Nav from "../components/nav"; import { Socials } from "../components/ui"; import { me } from "../content/site";
 export const metadata={title:{default:`${me.name} | AI and software projects`,template:`%s | ${me.name}`},description:"Projects in AI, software and games, plus achievements in technology and sport."};
 export default function Layout({children}:{children:React.ReactNode}){
