@@ -1,3 +1,4 @@
+import { base } from "../content/base";
 import Link from "next/link";
 import { me, projects, achievements, skills, drives, interests } from "../content/site";
 import { Section, Shot, Socials } from "../components/ui";
@@ -26,10 +27,10 @@ export default function Home(){
   <section id="achievements" className="bg-deep text-white"><div className="wrap py-20 md:py-28">
     <h2 className="text-3xl font-bold md:text-4xl">Achievements</h2>
     <div className="mt-10 grid items-center gap-8 lg:grid-cols-2"><div><p className="text-6xl font-bold md:text-8xl">1st place</p><h3 className="mt-3 text-xl">Hack Club Haven Jaipur at JECRC University, with Neon Maze</h3><p className="mt-2 text-slate-300">15 November 2026. Haven is a game design competition by Hack Club.</p>
-      <Link href="/projects/neon-maze" className="mt-5 inline-block underline">See the project</Link><p className="mt-6 text-sm text-slate-300">Event and award photographs to be added.</p></div><a href="/media/haven.pdf"><img src="/media/haven.png" alt="First place certificate awarded to Parikshit Kumawat, Haven Jaipur, 15 November 2026" className="w-full rounded-lg"/></a></div>
+      <Link href="/projects/neon-maze" className="mt-5 inline-block underline">See the project</Link><p className="mt-6 text-sm text-slate-300">Event and award photographs to be added.</p></div><a href={`${base}/media/haven.pdf`}><img src={`${base}/media/haven.png`} alt="First place certificate awarded to Parikshit Kumawat, Haven Jaipur, 15 November 2026" className="w-full rounded-lg"/></a></div>
     <div className="mt-14 grid gap-8 md:grid-cols-3">{achievements.map(a=><article key={a.by} className="border-t border-white/30 pt-5"><h3 className="text-xl font-bold">{a.title}</h3><p className="text-slate-300">{a.by}</p><p className="mt-3">{a.text}</p>
       {a.photos.length?a.photos.map(s=><img key={s} src={s} alt={a.title} className="mt-3 rounded-lg"/>):<p className="mt-3 text-sm text-slate-400">Photos and certificate to be added</p>}</article>)}</div>
-    <a href="/media/certificate.pdf" className="mt-14 block max-w-sm"><img src="/media/certificate.png" alt="Certificate of participation, The Sim Racers Team" loading="lazy" className="rounded-lg"/><p className="mt-3 text-sm text-slate-300">Participation certificate: Arduino Physical AI Challenge India 2026, The Sim Racers Team</p></a>
+    <a href={`${base}/media/certificate.pdf`} className="mt-14 block max-w-sm"><img src={`${base}/media/certificate.png`} alt="Certificate of participation, The Sim Racers Team" loading="lazy" className="rounded-lg"/><p className="mt-3 text-sm text-slate-300">Participation certificate: Arduino Physical AI Challenge India 2026, The Sim Racers Team</p></a>
   </div></section>
 
   <Section id="skills" title="Skills and technical interests"><div className="mt-8 grid gap-8 md:grid-cols-3">{Object.entries(skills).map(([k,v])=><div key={k}><h3 className="font-bold text-navy">{k}</h3><ul className="mt-3 space-y-2 text-muted">{v.map(s=><li key={s}>{s}</li>)}</ul></div>)}</div></Section>
