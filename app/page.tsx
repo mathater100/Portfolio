@@ -11,8 +11,7 @@ export default function Home(){
       <h1 className="text-5xl font-bold leading-[1.02] tracking-tight text-navy md:text-7xl">Building ideas into meaningful technology.</h1>
       <p className="mt-6 max-w-xl text-lg text-muted">I’m {me.name}. I am interested in artificial intelligence, software development and understanding how technology can be used to solve practical problems. I enjoy exploring new ideas, developing projects and learning through hands-on experience.</p>
       <div className="my-8 flex flex-wrap gap-3"><a href="#projects" className="btn">Explore My Work</a><a href="#contact" className="btn-line">Get In Touch</a></div><Socials/></div>
-    <figure>{me.photo?<img src={me.photo} alt={me.name} className="rounded-xl"/>:<Link href="/projects/neon-maze"><Shot src="neon-2" alt="Neon Maze gameplay"/></Link>}
-      <figcaption className="mt-3 text-sm text-muted">Neon Maze, first place at Haven Jaipur</figcaption></figure>
+    <img src={base+me.photo} alt={me.name} width={1068} height={1080} className="mx-auto h-auto w-full max-w-md rounded-xl border border-line"/>
   </div></section>
 
   <Section id="about" title="About me" tint><div className="mt-6 grid gap-10 md:grid-cols-2">

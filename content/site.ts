@@ -1,5 +1,5 @@
 // Edit this file to change text, links and media. Empty strings show as "to be added".
-export const me = { name: "Parikshit Kumawat", email: "", github: "", linkedin: "", photo: "" };
+export const me = { name: "Parikshit Kumawat", email: "parikshitkumawat2010@gmail.com", github: "https://github.com/mathater100", linkedin: "", photo: "/media/me.jpg" };
 
 export type Project = { slug:string; name:string; category:string; summary:string; video?:string; images:string[];
   features:string[]; planned?:string[]; tech:string[]; role?:string; progress?:string; repo:string; demo:string };
@@ -25,7 +25,7 @@ export const projects: Project[] = [
   planned:["Wider desktop automation","Faster responses","Smoother voice interaction"],
   tech:["Local language models","Voice recognition","Wake-word detection","Text-to-speech","macOS development"],
   progress:"In development. The architecture, as planned: wake word, speech to text, local model, desktop action, spoken reply.",repo:"",demo:""},
- blank("mun-os","MUN OS"), blank("shortforge","ShortForge"),
+ blank("mun-os","MUN OS"),
 ];
 
 export const achievements = [
