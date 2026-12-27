@@ -5,14 +5,14 @@ html{scroll-behavior:smooth;scroll-padding-top:4rem} body{background:#fff;color:
 :focus-visible{outline:2px solid var(--color-accent);outline-offset:3px}
 @layer components{
  .wrap{@apply mx-auto w-full max-w-6xl px-5} .serif{font-family:"Source Serif 4 Variable",Georgia,serif;font-weight:600} .h2{font-family:"Source Serif 4 Variable",Georgia,serif;font-weight:600;@apply text-4xl tracking-tight text-navy md:text-5xl}
- .card{@apply rounded-sm border border-line bg-white transition duration-300 hover:-translate-y-1 hover:border-accent hover:shadow-xl}
+ .card{@apply rounded-2xl border border-line bg-white transition duration-300 hover:-translate-y-1 hover:border-accent hover:shadow-xl}
  .lift{@apply transition duration-300 hover:-translate-y-1}
  .navlink{position:relative} .navlink::after{content:"";position:absolute;inset:auto 0 2px;height:1.5px;background:var(--color-accent);transform:scaleX(0);transition:transform .25s} .navlink:hover::after,.navlink[aria-current]::after{transform:scaleX(1)}
  .rise{animation:rise .8s cubic-bezier(.22,1,.36,1) both}
- .btn{@apply inline-flex items-center gap-2 rounded-sm bg-navy px-5 py-3 font-medium text-white hover:bg-deep}
- .btn-line{@apply inline-flex items-center gap-2 rounded-sm border border-line bg-white px-4 py-2 text-sm font-medium text-navy hover:border-accent}
- .todo{@apply inline-flex items-center gap-2 rounded-sm border border-dashed border-line px-4 py-2 text-sm text-muted}
- .field{@apply w-full rounded-sm border border-line bg-white px-3 py-2 text-base font-normal normal-case}
+ .btn{@apply inline-flex items-center gap-2 rounded-full bg-navy px-5 py-3 font-medium text-white hover:bg-deep}
+ .btn-line{@apply inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-2 text-sm font-medium text-navy hover:border-accent}
+ .todo{@apply inline-flex items-center gap-2 rounded-2xl border border-dashed border-line px-4 py-2 text-sm text-muted}
+ .field{@apply w-full rounded-xl border border-line bg-white px-3 py-2 text-base font-normal normal-case}
 }
 @keyframes rise{from{opacity:0;transform:translateY(22px)}}
 @media (prefers-reduced-motion:reduce){.rise{animation:none}.card,.lift{transition:none}}

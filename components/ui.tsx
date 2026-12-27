@@ -15,4 +15,4 @@ export const Section = ({id,title,tint,children}:{id:string;title:string;tint?:b
   <section id={id} className={tint?"bg-mist":""}><div className="wrap py-20 md:py-28"><Reveal><h2 className="h2">{title}</h2>{children}</Reveal></div></section>;
 
 export const Shot = ({src,alt}:{src:string;alt:string}) =>
-  <img src={`${base}/media/${src}.jpg`} alt={alt} loading="lazy" className="aspect-[16/10] w-full rounded-lg border border-line bg-deep object-contain"/>;
+  <img src={`${base}/media/${src}.jpg`} alt={alt} loading="lazy" className="aspect-[16/10] w-full rounded-2xl border border-line bg-deep object-contain"/>;

@@ -4,8 +4,6 @@ export const me = { name: "Parikshit Kumawat", email: "parikshitkumawat2010@gmai
 export type Project = { slug:string; name:string; category:string; summary:string; video?:string; images:string[];
   features:string[]; planned?:string[]; tech:string[]; role?:string; progress?:string; repo:string; demo:string };
 
-const blank = (slug:string,name:string):Project => ({slug,name,category:"Details coming soon",summary:"Overview and purpose to be added.",images:[],features:[],tech:[],repo:"",demo:""});
-
 export const projects: Project[] = [
  {slug:"neon-maze",name:"Neon Maze",category:"Game development",
   summary:"A timed maze game, titled Neon Escape on screen, that won first place at Hack Club Haven Jaipur, held at JECRC University. Collect three energy cubes, dodge the bouncing orbs and escape in 90 seconds.",
@@ -25,7 +23,11 @@ export const projects: Project[] = [
   planned:["Wider desktop automation","Faster responses","Smoother voice interaction"],
   tech:["Local language models","Voice recognition","Wake-word detection","Text-to-speech","macOS development"],
   progress:"In development. The architecture, as planned: wake word, speech to text, local model, desktop action, spoken reply.",repo:"",demo:""},
- blank("mun-os","MUN OS"),
+ {slug:"mun-os",name:"MUN OS",category:"Committee management system",
+  summary:"A tool for chairing Indian parliamentary debates and UN-style committees. Chairs create or join a lobby, manage members, time speakers, award points and follow performance.",
+  video:"mun",images:["mun-1","mun-2","mun-3"],
+  features:["Create or join a committee lobby with a code","Import members from CSV or Excel, and export CSV","Attendance and roll call","Speaking timer with preset durations","Configurable marks and scoring categories","Performance graphs"],
+  tech:[],repo:"",demo:""},
 ];
 
 export const achievements = [
