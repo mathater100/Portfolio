@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@theme { --color-mist:#F7F9FC; --color-navy:#142B4A; --color-deep:#0B1930; --color-accent:#294E78; --color-ink:#172333; --color-muted:#64748B; --color-line:#E5EAF0; --font-sans:"Schibsted Grotesk Variable",sans-serif; }
+html{scroll-behavior:smooth;scroll-padding-top:4rem} body{background:#fff;color:var(--color-ink)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:focus-visible{outline:2px solid var(--color-accent);outline-offset:3px}
+@layer components{
+ .wrap{@apply mx-auto w-full max-w-6xl px-5} .h2{@apply text-3xl font-bold tracking-tight text-navy md:text-4xl}
+ .btn{@apply inline-flex items-center gap-2 rounded-md bg-navy px-5 py-3 font-medium text-white hover:bg-deep}
+ .btn-line{@apply inline-flex items-center gap-2 rounded-md border border-line bg-white px-4 py-2 text-sm font-medium text-navy hover:border-accent}
+ .todo{@apply inline-flex items-center gap-2 rounded-md border border-dashed border-line px-4 py-2 text-sm text-muted}
+ .field{@apply w-full rounded-md border border-line bg-white px-3 py-2 text-base font-normal normal-case}
+}
